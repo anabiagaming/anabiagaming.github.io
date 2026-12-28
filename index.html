@@ -3,25 +3,57 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Anabia Gaming Enterprise</title>
-<meta name="description" content="Anabia Gaming Enterprise makes Cheese Rollers, a mobile racing game about a mouse on a giant wheel of cheese.">
+<title>Cheese Rollers, a mobile game by Anabia Gaming Enterprise</title>
+<meta name="description" content="Balance a mouse on a giant wheel of cheese and race it through ten worlds. A free Android game, coming soon to Google Play.">
+<meta property="og:title" content="Cheese Rollers">
+<meta property="og:description" content="Balance a mouse on a giant wheel of cheese. Coming soon to Google Play.">
+<meta property="og:image" content="https://anabiagaming.github.io/share.jpg">
+<meta name="theme-color" content="#4a1d08">
 <link rel="icon" href="icon.png">
-<style>
-body{margin:0;background:#fff6dc;color:#4a1d08;font:18px/1.5 system-ui,sans-serif}
-main{max-width:560px;margin:0 auto;padding:48px 20px;text-align:center}
-img{width:168px;height:168px;border-radius:36px}
-h1{font-size:36px;line-height:1.15;margin:20px 0 8px}
-a{color:#a32c18;display:inline-block;padding:10px 0}
-footer{margin-top:40px;font-size:16px}
-</style>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Titan+One&display=swap">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-<main>
-<img src="icon.png" alt="Cheese Rollers app icon">
+<div class="race" aria-hidden="true"><div class="rail"></div><div class="wheel"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#ffd42a" stroke="#4a1d08" stroke-width="5"/><g fill="#e09a14"><circle cx="16" cy="17" r="4.500"/><circle cx="31" cy="15" r="3"/><circle cx="33" cy="29" r="5"/><circle cx="18" cy="33" r="3.500"/></g></svg></div><div class="flag"></div></div>
+<header class="hero">
+<picture><source media="(max-aspect-ratio: 1/1)" srcset="hero-phone.webp"><img src="hero.webp" alt="Pip the mouse cheering on top of a giant red cheese wheel, next to two rival mice at the starting line" width="1920" height="1080" fetchpriority="high"></picture>
+<div class="title">
 <h1>Cheese Rollers</h1>
-<p>Balance a mouse on a giant cheese wheel and race through 500 sky-high levels. Coming soon to Google Play.</p>
-<p><a href="privacy-policy.html">Privacy policy</a></p>
-<footer>Anabia Gaming Enterprise<br><a href="mailto:anabiagaming.support@gmail.com">anabiagaming.support@gmail.com</a></footer>
+<div class="blurb"><p>One brave mouse. One giant wheel of cheese. A very long way down.</p>
+<strong class="soon">Coming soon to Google Play</strong></div>
+</div>
+</header>
+<main>
+<section class="danger">
+<h2>Everything here wants to flatten you</h2>
+<figure class="big"><img src="hammer.webp" alt="A giant red hammer with an angry face has just squashed the mouse flat" width="1200" height="750"><figcaption><h3>Giant hammers</h3>Get caught underneath and you roll on as a pancake.</figcaption></figure>
+<div class="pair">
+<figure><img src="cutter.webp" alt="The cheese wheel cut in half, with the mouse somersaulting between the two pieces" width="960" height="710" loading="lazy"><figcaption><h3>Cheese cutters</h3>They slice the wheel, not the mouse. You land on a new one, if you have a life left.</figcaption></figure>
+<figure><img src="cat.webp" alt="Lady Claws, a purple cat in a crown and red cape, chasing the mouse along the track" width="992" height="760" loading="lazy"><figcaption><img class="claws" src="lady-claws.webp" alt="" width="160" height="160" loading="lazy"><h3>Lady Claws</h3>Bump into a box in Endless and she gives chase. Roll cleanly to lose her.</figcaption></figure>
+</div>
+</section>
+<section class="racers">
+<div class="stage"><img id="pic" src="racer1.webp" alt="Pip on a cheese wheel" width="780" height="1040"></div>
+<div class="who">
+<h2>Pick your racer</h2>
+<div class="info" aria-live="polite"><h3 id="name">Pip</h3><p><b id="power">Head Start</b><span id="text">Begins every race with a full boost bar.</span></p></div>
+<fieldset><legend class="sr">Racers</legend><label><input type="radio" name="racer" value="1" data-name="Pip" data-power="Head Start" data-text="Begins every race with a full boost bar." checked><img src="racer1.webp" alt="" width="780" height="1040" loading="lazy"><span>Pip</span></label><label><input type="radio" name="racer" value="2" data-name="Brie-Anna" data-power="Quick Feet" data-text="Her boost bar refills 20% faster."><img src="racer2.webp" alt="" width="780" height="1040" loading="lazy"><span>Brie-Anna</span></label><label><input type="radio" name="racer" value="3" data-name="Gus Gouda" data-power="Deep Pockets" data-text="Every coin is worth 15% more."><img src="racer3.webp" alt="" width="780" height="1040" loading="lazy"><span>Gus Gouda</span></label><label><input type="radio" name="racer" value="4" data-name="Roque Ford" data-power="Big Heart" data-text="Gets one extra heart in every race."><img src="racer4.webp" alt="" width="780" height="1040" loading="lazy"><span>Roque Ford</span></label><label><input type="radio" name="racer" value="5" data-name="Hazel" data-power="Cheek Pouch" data-text="Power-ups last 25% longer."><img src="racer5.webp" alt="" width="780" height="1040" loading="lazy"><span>Hazel</span></label><label><input type="radio" name="racer" value="6" data-name="Clover" data-power="Bunny Hop" data-text="Jumps are 7% stronger."><img src="racer6.webp" alt="" width="780" height="1040" loading="lazy"><span>Clover</span></label><label><input type="radio" name="racer" value="7" data-name="Whiskers" data-power="Nine Lives" data-text="The first fall in each race costs nothing."><img src="racer7.webp" alt="" width="780" height="1040" loading="lazy"><span>Whiskers</span></label><label><input type="radio" name="racer" value="8" data-name="Bao" data-power="Bear Hug" data-text="Bumpers and rivals cannot push Bao about."><img src="racer8.webp" alt="" width="780" height="1040" loading="lazy"><span>Bao</span></label><label><input type="radio" name="racer" value="9" data-name="Bolt" data-power="Magnet Paws" data-text="Coins close by jump to Bolt, all the time."><img src="racer9.webp" alt="" width="780" height="1040" loading="lazy"><span>Bolt</span></label><label><input type="radio" name="racer" value="10" data-name="Nova" data-power="Jet Fuel" data-text="Jetpacks last 50% longer."><img src="racer10.webp" alt="" width="780" height="1040" loading="lazy"><span>Nova</span></label></fieldset>
+</div>
+</section>
+<section class="worlds">
+<h2>Ten worlds, 500 levels</h2>
+<ul tabindex="0" aria-label="The ten worlds, scroll sideways"><li><img src="world1.webp" alt="Morning Clouds in Cheese Rollers" width="960" height="600" loading="lazy"><h3>Morning Clouds</h3></li><li><img src="world2.webp" alt="Kitchen Counter in Cheese Rollers" width="960" height="600" loading="lazy"><h3>Kitchen Counter</h3></li><li><img src="world3.webp" alt="Garden Picnic in Cheese Rollers" width="960" height="600" loading="lazy"><h3>Garden Picnic</h3></li><li><img src="world4.webp" alt="Sky Harbour in Cheese Rollers" width="960" height="600" loading="lazy"><h3>Sky Harbour</h3></li><li><img src="world5.webp" alt="Candy Peaks in Cheese Rollers" width="960" height="600" loading="lazy"><h3>Candy Peaks</h3></li><li><img src="world6.webp" alt="Rusty Canyon in Cheese Rollers" width="960" height="600" loading="lazy"><h3>Rusty Canyon</h3></li><li><img src="world7.webp" alt="Frosty Fondue in Cheese Rollers" width="960" height="600" loading="lazy"><h3>Frosty Fondue</h3></li><li><img src="world8.webp" alt="Coral Reef in Cheese Rollers" width="960" height="600" loading="lazy"><h3>Coral Reef</h3></li><li><img src="world9.webp" alt="Lava Larder in Cheese Rollers" width="960" height="600" loading="lazy"><h3>Lava Larder</h3></li><li><img src="world10.webp" alt="Moon of Cheese in Cheese Rollers" width="960" height="600" loading="lazy"><h3>Moon of Cheese</h3></li></ul>
+</section>
 </main>
+<footer>
+<img src="icon.png" alt="" width="512" height="512" loading="lazy">
+<h2>You made it to the finish</h2>
+<p>Cheese Rollers is free to play and coming soon to Google Play. Adverts only play if you choose to watch one, and there is one optional purchase.</p>
+<p class="links"><a href="mailto:anabiagaming.support@gmail.com">anabiagaming.support@gmail.com</a><a href="privacy-policy.html">Privacy policy</a></p>
+<p class="by">Made by Anabia Gaming Enterprise, London</p>
+</footer>
+<script src="site.js"></script>
 </body>
 </html>

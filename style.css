@@ -1,0 +1,44 @@
+:root{--ink:#4a1d08;--cheese:#ffd42a;--red:#c22e1a;--teal:#0b6f6b;--night:#2b1760;--sky:#b9cfe4;--milk:#fffaf0}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font:500 1.125rem/1.55 ui-rounded,"SF Pro Rounded","Segoe UI",Roboto,system-ui,sans-serif;color:var(--ink);background:var(--red)}
+img{display:block;max-width:100%;height:auto}h1,h2,h3{font-family:"Titan One","Arial Rounded MT Bold","Archivo Black",sans-serif;font-weight:400;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(2.1rem,6vw,4.2rem)}h3{font-size:clamp(1.45rem,2.6vw,2rem)}p{margin:0}a{color:inherit}
+:focus-visible{outline:4px solid var(--teal);outline-offset:3px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* the race bar from the game: the wheel rolls to the flag as you scroll */
+.race{position:fixed;z-index:5;top:12px;left:20px;right:20px;height:40px;pointer-events:none}
+.rail{position:absolute;inset:13px 14px 13px 14px;background:#fff9;border:4px solid var(--ink);border-radius:9px}
+.wheel{position:absolute;left:0;top:0;width:40px;height:40px;transform:translateX(calc(var(--p,0)*(100vw - 92px))) rotate(calc(var(--p,0)*var(--turns,3600deg)))}
+.wheel svg{display:block;filter:drop-shadow(0 0 0 #fff)}
+.flag{position:absolute;right:0;top:3px;width:22px;height:34px;border:4px solid var(--ink);background:conic-gradient(#fff 25%,var(--ink) 0 50%,#fff 0 75%,var(--ink) 0) 0 0/10px 10px}
+.hero{position:relative;height:100vh;height:100svh;min-height:540px;max-height:1100px;overflow:hidden;background:var(--sky)}
+.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:70% 60%}
+.title{position:absolute;left:clamp(20px,5vw,88px);top:clamp(76px,13vh,150px);max-width:min(46vw,640px)}
+h1{font-size:clamp(3rem,7.5vw,9rem);line-height:.88;color:var(--cheese);-webkit-text-stroke:.17em var(--ink);paint-order:stroke fill;filter:drop-shadow(0 .06em 0 var(--red));padding:.08em}
+.blurb{background:var(--ink);color:#fff;border-radius:18px;padding:18px 24px 20px;margin:22px 0 0 6px;max-width:min(27rem,33vw)}.title p{font-size:clamp(1.1rem,1.5vw,1.3rem);line-height:1.4;font-weight:600;margin:0 0 10px}
+.soon{display:block;font:400 clamp(1.05rem,1.45vw,1.4rem)/1.25 "Titan One","Arial Rounded MT Bold","Archivo Black",sans-serif;color:var(--cheese)}
+section{padding:clamp(64px,9vw,128px) clamp(20px,5vw,88px)}
+.danger{background:var(--red);color:#fff;border-top:10px solid var(--ink)}.danger h2{max-width:12em;margin-bottom:clamp(28px,4vw,56px)}
+figure{margin:0}figure>img{width:100%;border:6px solid var(--ink);border-radius:10px}
+figcaption{position:relative;padding:16px 0 0;max-width:34em}figcaption h3{color:var(--cheese);margin-bottom:4px}
+.big>img{aspect-ratio:2/1;object-fit:cover;object-position:50% 72%}
+.pair{display:grid;grid-template-columns:5fr 6fr;gap:clamp(24px,4vw,64px);margin-top:clamp(40px,5vw,72px);align-items:start}.pair figure:last-child{margin-top:clamp(0px,7vw,96px)}.pair figure>img{aspect-ratio:4/3;object-fit:cover}
+.claws{position:absolute;right:0;top:-92px;width:128px;height:128px;border-radius:50%;border:6px solid var(--ink)}
+.racers{background:var(--cheese);display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(28px,6vw,96px);align-items:center;border-top:10px solid var(--ink)}
+.stage img{width:100%;aspect-ratio:3/4;object-fit:cover;border:6px solid var(--ink);border-radius:10px;background:var(--sky)}
+.info{margin:22px 0 26px;min-height:7.4em}.info h3{font-size:clamp(1.9rem,4vw,3rem);color:var(--red);margin-bottom:6px}.info b,.info span{display:block}.info b{font-size:1.25rem}
+fieldset{border:0;margin:0;padding:0;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+label{position:relative;cursor:pointer;text-align:center;font-size:.875rem;line-height:1.2;font-weight:600}label input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+label img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 13%;border:4px solid var(--ink);border-radius:50%;margin-bottom:5px;transition:transform .15s}
+label input:checked+img{border-color:var(--red);box-shadow:0 0 0 4px var(--red);transform:scale(1.06)}label input:focus-visible+img{outline:4px solid var(--teal);outline-offset:6px}
+.worlds{background:var(--night);color:#fff;padding-inline:0;border-top:10px solid var(--ink)}.worlds h2{padding-inline:clamp(20px,5vw,88px)}
+.worlds ul{list-style:none;margin:clamp(24px,4vw,48px) 0 0;padding:4px clamp(20px,5vw,88px) 22px;display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x proximity;scroll-padding-inline:clamp(20px,5vw,88px);scrollbar-color:var(--cheese) #0004}
+.worlds li{flex:0 0 min(78vw,560px);scroll-snap-align:start}.worlds li img{width:100%;border-radius:10px;margin-bottom:12px}
+footer{background:var(--sky);border-top:10px solid var(--ink);text-align:center;padding:clamp(56px,8vw,104px) 20px 64px;display:grid;justify-items:center;gap:16px}
+footer img{width:136px;border-radius:30px;border:5px solid var(--ink)}footer p{max-width:34em}.links{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 28px;font-weight:700}.links a{padding:10px 0;text-underline-offset:4px}.by{font-size:1rem}
+.page{background:var(--milk);max-width:none}.page .bar{background:var(--cheese);border-bottom:8px solid var(--ink);padding:16px 20px}.page .bar a{font:400 1.5rem/1.2 "Titan One","Arial Rounded MT Bold","Archivo Black",sans-serif;text-decoration:none;display:block;max-width:44rem;margin:auto}
+.page article{max-width:44rem;margin:auto;padding:40px 20px 72px}.page h1{font-size:clamp(2rem,6vw,3rem);color:var(--ink);-webkit-text-stroke:0;filter:none;line-height:1.05;padding:0;margin-bottom:12px}.page h2{font-size:1.5rem;margin:34px 0 8px}.page p,.page ul{margin:0 0 12px}.page a{overflow-wrap:anywhere}
+@media(max-width:760px){.pair,.racers{grid-template-columns:minmax(0,1fr)}.pair figure:last-child{margin-top:0}.big>img{aspect-ratio:4/3;object-position:36% 60%}.stage{max-width:340px;width:100%;margin:auto}.claws{width:104px;height:104px;top:-74px}.info{min-height:8.2em}}
+@media(max-aspect-ratio:1/1){.hero picture img{object-position:50% 0}.title{inset:54px 0 0;max-width:none;text-align:center}h1{font-size:min(17vw,7.7vh);padding:.08em 12px}.blurb{position:absolute;left:0;right:0;bottom:0;margin:0;max-width:none!important;border-radius:0;padding:18px 24px 14px}.title p{max-width:24em;margin-inline:auto}}
+@media(max-width:430px){label{font-size:.8125rem}fieldset{gap:12px 8px}}
+@media(prefers-reduced-motion:reduce){.wheel{transform:translateX(calc(var(--p,0)*(100vw - 92px)))}label img{transition:none}}
